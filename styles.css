@@ -1,0 +1,113 @@
+/* Перезагрузка */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    color: #222;
+    line-height: 1.45;
+}
+
+/* Заголовок */
+.header {
+    height: 150px;
+    background-color: #7e7e7e;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.header h1 { margin: 0; font-size: 28px; }
+.header .muted { margin: 4px 0 0 0; opacity: 0.95; }
+
+/* Заголовок контейнеру */
+.hero {
+    height: 550px;
+    background: #fecfa7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Загальні текстові блоки */
+.text-block {
+    padding: 40px 20px;
+    text-align: center;
+}
+.text-block.large { padding: 40px 20px; }
+
+/* Зіставлення кольорів макету */
+.pink { background: #f7b6c8; }
+.green { background: #3fd0a2; color: #063b2f; }
+.orange { background: #f7b87b; }
+
+/* Обгортка зображень */
+.image-wrapper {
+    background: #f7b6c8;
+}
+
+/* Тонкі рожеві смуги над та під секцією зображення */
+.thin-pink {
+    padding: 12px 20px;
+    text-align: center;
+}
+
+/* Розділ зображення з синіми блоками */
+.image-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: flex-start;
+    padding: 30px 20px;
+}
+
+/* Сині блоки */
+.image-box {
+    width: 360px;
+    height: 350px;
+    background: #5aa3e8;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.image-box .placeholder {
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.4);
+}
+
+/* Ширина поля опису */
+.image-description {
+    width: 800px;
+    background: #5aa3e8;
+    padding: 20px;
+    color: #07304a;
+}
+
+/* Продовження рожевого блоку */
+.text-block.pink.continuation {
+    padding: 20px;
+}
+
+/* Футер */
+.footer {
+    height: 200px;
+    background: #4b4b4b;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Адаптивні налаштування */
+@media (max-width: 880px) {
+    .image-section { flex-direction: column; align-items: center; }
+    .image-description { width: 90%; }
+    .image-box { width: 90%; }
+}
